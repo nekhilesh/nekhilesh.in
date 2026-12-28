@@ -179,7 +179,7 @@ if (project?.source) {
     const templateParams = {
       project_name: project.title,
       from_name: formData.get("name"),
-      reply_to: formData.get("email"),
+      from_email: formData.get("email"),
       company: formData.get("company") || "Not provided",
       preferred_datetime: formData.get("preferred_datetime"),
       time_zone: timeZone,
