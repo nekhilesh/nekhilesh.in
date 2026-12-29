@@ -4,7 +4,7 @@ const projects = {
     category: "Open source · Self-hosted · Omnichannel",
     summary: "Bring customer conversations from chat, email, and social channels into one self-hosted support workspace—with optional WhatsApp growth tools.",
     description: "Chatwoot is an open-source customer support platform that brings customer conversations into a shared team inbox. This project covers planning, deploying, securing, and configuring a self-hosted Chatwoot instance, with optional enhancements from the independently maintained chatwoot-power-tools project.",
-    video: "https://www.youtube-nocookie.com/embed/O2X6aQmdkCk?rel=0",
+    video: "videos/Welcome_to_Chatwoot_Open_Source_Tour.mp4",
     source: "https://github.com/chatwoot/chatwoot",
     features: [
       "Shared omnichannel inbox for website live chat, email, WhatsApp, Facebook, Instagram, Telegram, SMS, and other supported channels",
@@ -89,7 +89,12 @@ if (project) {
   document.querySelector("#project-title").textContent = project.title;
   document.querySelector("#project-summary").textContent = project.summary;
   document.querySelector("#project-description").textContent = project.description;
-  document.querySelector("#project-video").src = project.video || "https://www.youtube-nocookie.com/embed/M7lc1UVf-VE?rel=0";
+  const projectVideo = document.querySelector("#project-video");
+  if (project.video) {
+    projectVideo.src = project.video;
+  } else {
+    document.querySelector(".video-banner").hidden = true;
+  }
 
   const deliverables = document.querySelector("#project-deliverables");
   appendListItems(deliverables, project.deliverables);
