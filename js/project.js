@@ -2,8 +2,8 @@ const projects = {
   chatwoot: {
     title: "Chatwoot - Self-Hosted Customer Support",
     category: "Open source · Self-hosted · Omnichannel",
-    summary: "Bring customer conversations from chat, email, and social channels into one self-hosted support workspace—with optional WhatsApp growth tools.",
-    description: "Chatwoot is an open-source customer support platform that brings customer conversations into a shared team inbox. This project covers planning, deploying, securing, and configuring a self-hosted Chatwoot instance, with optional enhancements from the independently maintained chatwoot-power-tools project.",
+    summary: "Bring customer conversations from chat, email, and social channels into one self-hosted support workspace—with and WhatsApp growth tools.",
+    description: "Chatwoot is an open-source customer support platform that brings customer conversations into a shared team inbox. It covers planning, deploying, securing, and configuring a self-hosted Chatwoot instance, with enhancements from the independently maintained chatwoot-power-tools project.",
     video: "videos/Welcome_to_Chatwoot_Open_Source_Tour.mp4",
     source: "https://github.com/chatwoot/chatwoot",
     features: [
@@ -18,20 +18,20 @@ const projects = {
     powerTools: [
       "Smart CSV and Excel contact import with column mapping, duplicate checks, custom attributes, and import summaries",
       "WhatsApp template-message sequences with configurable steps and scheduled follow-ups",
-      "Visual conversation-flow builder with triggers, messages, questions, branching conditions, delays, actions, webhooks, and agent handoff",
+      "Visual conversation-flow builder with Whatsapp Form Integration, Whatsapp Template Integration, triggers, messages, questions, branching conditions, delays, actions, webhooks, and agent handoff, ",
       "WhatsApp Template Studio for building templates and tracking approval status",
       "Campaign delivery analytics with delivery funnels and per-recipient outcomes",
       "WhatsApp compliance helpers including consent tracking, opt-out detection, and quality guardrails"
     ],
-    powerToolsNote: "Power Tools is a separate open-source add-on, not a built-in Chatwoot feature. Its README currently specifies self-hosted Chatwoot 4.17.1+ on Linux with Docker Compose v2; WhatsApp features also depend on a configured WhatsApp Cloud API account and Meta-approved templates.",
+    powerToolsNote: "Power Tools is a separate open-source add-on, not a built-in Chatwoot feature.",
     deliverables: [
-      "Deployment plan and self-hosted Chatwoot installation on your Linux server",
+      "Deployment plan and self-hosted Chatwoot installation on your Linux VPS, Dedicated Server or Shared Server",
       "Domain, HTTPS, environment settings, backups, and baseline operational checks",
       "Workspace, users, teams, roles, inboxes, and routing configuration",
       "Website chat widget setup and agreed channel integrations",
       "Conversation automations, labels, canned replies, and custom contact fields",
       "Help Center setup, reporting walkthrough, and admin handover documentation",
-      "Optional chatwoot-power-tools installation and agreed module configuration"
+      "Chatwoot-power-tools installation and agreed module configuration"
     ],
     technologies: ["Chatwoot", "Docker Compose", "PostgreSQL", "Redis", "Nginx", "WhatsApp Cloud API"]
   },
